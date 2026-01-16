@@ -1,0 +1,703 @@
+/* General Body and Login Page Styles */
+body {
+    background-color: #f8f9fa; /* Light grey background for dashboard */
+}
+
+.login-body {
+    background-color: #f0f2f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 450px;
+    border: none;
+    border-radius: 1rem;
+}
+
+/* Navbar Styles */
+.bioride-nav {
+    background-color: #343a40; /* Dark Gray */
+}
+
+.bioride-logo {
+    height: 35px;
+}
+
+/* Dashboard Card Styles */
+.card {
+    border-radius: 0.75rem;
+    border: none;
+}
+
+.card-header {
+    font-weight: 500;
+}
+
+/* Ride Request Card Styles */
+.ride-request-card {
+    border-left: 4px solid #0d6efd; /* Bootstrap Primary Blue */
+    margin-bottom: 1rem;
+    border-radius: 0.25rem !important;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.ride-request-card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.ride-request-card .text-primary {
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;  
+}
+
+.card {
+    border: none;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.list-group-item {
+    border-color: #f0f0f0 !important;
+}
+
+.list-group-item strong {
+    color: #555;
+}
+
+/* Dark Mode Adjustments */
+html.dark-mode .list-group-item {
+    background-color: #3a3a3a;
+    border-color: #4a4a4a !important;
+}
+
+html.dark-mode .list-group-item strong {
+    color: #ccc;
+}
+
+.navbar-profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;   
+    border: 2px solid #fff;
+    transition: transform 0.2s;
+}
+
+.navbar-profile-pic:hover {
+    transform: scale(1.1);
+}
+
+
+.profile-card {
+    border: none;
+    border-radius: 15px;
+}
+
+.profile-card-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border: 4px solid #0d6efd; /* Blue border */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.profile-card .list-group-item {
+    background-color: transparent; 
+    border: none;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.nav-tabs .nav-link {
+    color: #495057;
+    font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+    color: #0d6efd;
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+
+.tab-content {
+    border: 1px solid #dee2e6;
+    border-top: none;
+    border-radius: 0 0 .25rem .25rem;
+}
+
+.tab-content .list-group-item {
+    border: none;
+}
+
+/* --- START: RIDE HISTORY TAB STYLES --- */
+
+.card-header-tabs {
+    margin-bottom: -1px; /* Align tabs with card border */
+}
+
+.history-ride-item {
+    border-radius: 8px !important;
+    margin-bottom: 1rem;
+    border: 1px solid #e9ecef;
+}
+
+/* Style for completed rides */
+.history-ride-item.completed {
+    border-left: 5px solid #198754; /* Green accent for success */
+}
+
+/* Style for cancelled rides */
+.history-ride-item.cancelled {
+    border-left: 5px solid #dc3545; /* Red accent for danger/cancelled */
+    background-color: #fcfcfc;
+}
+
+html.dark-mode .history-ride-item.cancelled {
+    background-color: #3a3a3a;
+}
+
+.summary-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.summary-card .icon-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin: 0 auto;
+}
+
+.history-ride-item {
+    border-radius: 8px !important;
+    margin-bottom: 1rem;
+    border: 1px solid #e9ecef;
+    border-left: 5px solid #0d6efd; /* Blue accent */
+}
+
+/* --- END: RIDE HISTORY & EARNINGS STYLES --- */
+/* --- START: MODERN LOGOUT CONFIRMATION STYLES --- */
+.logout-body {
+    background: linear-gradient(135deg, #007bff 0%, #00c6ff 100%);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.logout-wrapper {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+.logout-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.logout-icon {
+    font-size: 3.5rem;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.logout-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #343a40;
+}
+
+.logout-text {
+    font-size: 1rem;
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+
+.logout-actions .btn {
+    font-size: 1rem;
+    padding: 0.75rem;
+    border-radius: 10px;
+}
+
+.logout-actions .btn-primary {
+    background-color: red !important;
+    border: none;
+}
+
+.logout-actions .btn-outline-secondary {
+    border-color: #007bff;
+    color: #007bff;
+}
+
+.logout-actions .btn-outline-secondary:hover {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+/* --- END: MODERN LOGOUT CONFIRMATION STYLES --- */
+/* Cancel Ride Button Styles */
+.btn-cancel-ride {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a5a 100%);
+    border: none;
+    color: white;
+    font-weight: 500;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(255, 107, 107, 0.2);
+}
+
+.btn-cancel-ride:hover {
+    background: linear-gradient(135deg, #ff5252 0%, #e53e3e 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(255, 107, 107, 0.3);
+    color: white;
+}
+
+.btn-cancel-ride:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(255, 107, 107, 0.2);
+}
+
+/* Cancel Modal Styles */
+.modal-content {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.modal-header.bg-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%) !important;
+}
+
+.modal-footer .btn-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.modal-footer .btn-danger:hover {
+    background: linear-gradient(135deg, #c82333 0%, #bd2130 100%);
+    transform: translateY(-1px);
+}
+
+.modal-footer .btn-secondary {
+    background-color: #6c757d;
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.modal-footer .btn-secondary:hover {
+    background-color: #5a6268;
+    transform: translateY(-1px);
+}
+
+/* Form Select Styling */
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Success/Error Message Styles */
+.alert-success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    border: none;
+    border-radius: 0.75rem;
+    border-left: 4px solid #28a745;
+}
+
+.alert-danger {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    border: none;
+    border-radius: 0.75rem;
+    border-left: 4px solid #dc3545;
+}
+
+/* Driver Navbar Background - Darker Blue Theme */
+.driver-navbar {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #2563eb 100%);
+    box-shadow: 0 2px 10px rgba(30, 58, 138, 0.15);
+    border-bottom: 3px solid #3b82f6;
+    padding: 0.75rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+/* Driver Logo Section */
+.driver-logo .navbar-brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white !important;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.driver-logo .bioride-logo {
+    height: 55px;
+    width: auto;
+    margin-right: 10px;
+    filter: brightness(1.1);
+}
+
+.driver-panel-text {
+    color: #e0f2fe !important;
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Driver Navigation Links Container */
+.driver-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Individual Driver Navigation Links */
+.driver-nav-link {
+    color: #e0f2fe !important;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.driver-nav-link:hover {
+    color: white !important;
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.driver-nav-link.active,
+.driver-nav-link:focus {
+    color: #fbbf24 !important;
+    background-color: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.driver-nav-link i {
+    margin-right: 0.5rem;
+    font-size: 1rem;
+}
+
+/* Driver Profile Section */
+.driver-profile-section {
+    margin-left: 1rem;
+}
+
+.driver-profile-pic-circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #60a5fa;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(96, 165, 250, 0.3);
+}
+
+.driver-profile-pic-circle:hover {
+    transform: scale(1.05);
+    border-color: #fbbf24;
+    box-shadow: 0 4px 12px rgba(251, 191, 36, 0.4);
+}
+
+/* Dropdown Menu Styling */
+.dropdown-menu {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    min-width: 200px;
+    padding: 0.5rem 0;
+    margin-top: 0.5rem;
+}
+
+.dropdown-header h6 {
+    color: #1e40af;
+    font-weight: 600;
+}
+
+.dropdown-item {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #eff6ff;
+    color: #1e40af;
+    transform: translateX(5px);
+}
+
+.dropdown-item.text-danger:hover {
+    background-color: #fef2f2;
+    color: #dc2626;
+}
+
+/* Mobile Responsive */
+@media (max-width: 991.98px) {
+    .driver-nav-links {
+        display: none;
+    }
+    
+    .driver-navbar .container-fluid {
+        flex-wrap: wrap;
+    }
+    
+    .driver-logo {
+        flex: 1;
+    }
+    
+    .driver-profile-section {
+        margin-left: auto;
+        margin-right: 1rem;
+    }
+    
+    .navbar-collapse {
+        margin-top: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 1rem;
+    }
+    
+    .navbar-nav .nav-link {
+        color: #e0f2fe !important;
+        padding: 0.75rem 1rem;
+        border-radius: 6px;
+        margin: 0.25rem 0;
+        transition: all 0.3s ease;
+    }
+    
+    .navbar-nav .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: white !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .driver-panel-text {
+        display: none;
+    }
+    
+    .driver-logo .bioride-logo {
+        height: 45px;
+    }
+    
+    .driver-profile-pic-circle {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Active Page Highlighting */
+.driver-navbar .driver-nav-link[href*="dashboard"]:hover,
+body[data-page="dashboard"] .driver-nav-link[href*="dashboard"] {
+    color: #fbbf24 !important;
+}
+
+.driver-navbar .driver-nav-link[href*="profile"]:hover,
+body[data-page="profile"] .driver-nav-link[href*="profile"] {
+    color: #fbbf24 !important;
+}
+
+.driver-navbar .driver-nav-link[href*="history"]:hover,
+body[data-page="history"] .driver-nav-link[href*="history"] {
+    color: #fbbf24 !important;
+}
+
+.driver-navbar .driver-nav-link[href*="earnings"]:hover,
+body[data-page="earnings"] .driver-nav-link[href*="earnings"] {
+    color: #fbbf24 !important;
+}
+
+/* Remove old navbar styles */
+.bioride-nav {
+    display: none;
+}
+
+/* Update body background for driver pages */
+body {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    min-height: 100vh;
+}
+
+/* Add these styles to your existing driver.css file */
+
+/* Map Container Styles */
+#map {
+    height: 500px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.map-card {
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+.map-card .card-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: white;
+    font-weight: 600;
+}
+
+.map-card .card-header h5 {
+    color: white;
+}
+
+.route-info {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    border: 1px solid #e5e7eb;
+}
+
+.route-info-item {
+    display: inline-block;
+    margin-right: 2rem;
+    font-size: 0.9rem;
+}
+
+.route-info-item i {
+    color: #2563eb;
+    margin-right: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.route-info-item strong {
+    color: #1e293b;
+}
+
+.route-info-item span {
+    color: grey;
+}
+
+/* Add these styles to your driver.css file or in a <style> tag in driver_profile.php */
+
+/* Smaller profile picture styles */
+.profile-pic-circle.large {
+    width: 150px !important;  /* Reduced from default */
+    height: 150px !important; /* Reduced from default */
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #e3e3e3;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Reduce profile card padding and font sizes */
+.profile-card {
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.profile-card .card-body {
+    padding: 1.5rem !important; /* Reduced padding */
+}
+
+.profile-card h4.card-title {
+    font-size: 1.25rem !important; /* Smaller name */
+    margin-bottom: 0.5rem;
+}
+
+.profile-card p.text-muted {
+    font-size: 0.875rem !important; /* Smaller subtitle */
+    margin-bottom: 1rem;
+}
+
+/* Smaller list items in profile card */
+.profile-card .list-group-item {
+    padding: 0.5rem 1rem !important; /* Reduced padding */
+    font-size: 0.875rem !important; /* Smaller text */
+}
+
+.profile-card .list-group-item i {
+    font-size: 1rem !important; /* Smaller icons */
+}
+
+.profile-card .badge {
+    font-size: 0.75rem !important;
+}
+
+/* Adjust the main content tabs */
+.nav-tabs .nav-link {
+    padding: 0.5rem 1rem !important; /* Smaller tab buttons */
+    font-size: 0.875rem !important;
+}
+
+.tab-content {
+    padding: 1rem !important; /* Reduced content padding */
+}
+
+.tab-content h5 {
+    font-size: 1.1rem !important; /* Smaller headings */
+    margin-bottom: 1rem !important;
+}
+
+.tab-content .list-group-item {
+    padding: 0.75rem 1rem !important; /* Smaller list items */
+    font-size: 0.875rem !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .profile-pic-circle.large {
+        width: 120px !important;
+        height: 120px !important;
+    }
+    
+    .profile-card h4.card-title {
+        font-size: 1.1rem !important;
+    }
+}
+
+/* Make the overall container more compact */
+.container-fluid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Reduce card spacing */
+.card {
+    margin-bottom: 1rem !important;
+}
+
+/* Smaller buttons */
+.btn {
+    padding: 0.375rem 0.75rem !important;
+    font-size: 0.875rem !important;
+}

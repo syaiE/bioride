@@ -1,0 +1,78 @@
+/* --- Modern Wallet Page Styling --- */
+
+/* Use a clean background color for the page */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Main Balance Card with Blue Gradient */
+.wallet-balance-card {
+    background: linear-gradient(45deg, #0d6efd, #0dcaf0);
+    color: white;
+    border-radius: 1rem !important; /* Use !important to override Bootstrap if needed */
+    border: none;
+    transition: transform 0.2s ease-in-out;
+}
+
+.wallet-balance-card:hover {
+    transform: translateY(-5px);
+}
+
+.wallet-balance-card .card-body {
+    position: relative;
+    z-index: 1;
+}
+
+.wallet-balance-card h6 {
+    color: rgba(255, 255, 255, 0.8);
+    letter-spacing: 1px;
+}
+
+.wallet-balance-card .display-4 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Driver Payment Details Card */
+.payment-details-card .list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    padding: 0.75rem 0;
+}
+
+.payment-details-card .list-group-item strong {
+    color: #495057;
+}
+
+.payment-details-card .list-group-item .value {
+    color: #212529;
+    font-weight: 500;
+}
+
+/* Copy to Clipboard Button */
+.copy-btn {
+    background: none;
+    border: none;
+    color: #0d6efd;
+    cursor: pointer;
+    padding: 0 0.5rem;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.copy-btn:hover {
+    opacity: 1;
+}
+
+/* Placeholder for when no driver is assigned */
+.no-driver-info {
+    padding: 2rem;
+    text-align: center;
+}
+
+.no-driver-info i {
+    font-size: 2.5rem;
+    color: #ced4da;
+    margin-bottom: 1rem;
+}

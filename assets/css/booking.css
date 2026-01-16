@@ -1,0 +1,240 @@
+/* Header and Navigation Styles */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Map Container Styles */
+.map-container {
+    position: relative;
+    height: calc(100vh - 56px);
+    margin-top: 56px;
+    overflow: hidden;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+}
+
+.map-overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.location-search {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+/* Booking Form Styles */
+.booking-form-container {
+    height: calc(100vh - 56px);
+    margin-top: 56px;
+    overflow-y: auto;
+    background: #f8f9fa;
+}
+
+.booking-form {
+    padding: 2rem;
+    background: white;
+    height: 100%;
+}
+
+.booking-form h2 {
+    color: #333;
+    font-weight: 600;
+}
+
+/* Vehicle Options Styles */
+.vehicle-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.vehicle-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.vehicle-option:hover {
+    border-color: #0d6efd;
+    background: #f8f9fa;
+}
+
+.vehicle-option.active {
+    border-color: #0d6efd;
+    background: #e7f1ff;
+}
+
+.vehicle-option i {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #6c757d;
+}
+
+.vehicle-option.active i {
+    color: #0d6efd;
+}
+
+.vehicle-option span {
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+/* Ride Details Styles */
+.ride-details {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    color: #495057;
+}
+
+.detail-item:last-child {
+    margin-bottom: 0;
+    padding-top: 0.5rem;
+    border-top: 1px solid #dee2e6;
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+/* Form Control Styles */
+.form-control {
+    border: 1px solid #ced4da;
+    padding: 0.75rem 1rem;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.input-group-text {
+    background: #f8f9fa;
+    border: 1px solid #ced4da;
+}
+
+/* Button Styles */
+.btn-primary {
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Loading Modal Styles */
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 991.98px) {
+    .map-container {
+        height: 50vh;
+    }
+    
+    .booking-form-container {
+        height: auto;
+    }
+    
+    .booking-form {
+        padding: 1rem;
+    }
+}
+
+/* Animation Styles */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.booking-form {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Custom Scrollbar */
+.booking-form-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.booking-form-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.booking-form-container::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.booking-form-container::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Notes Modal Styles */
+#notesModal .modal-content {
+    border-radius: 12px;
+}
+
+#notesModal .modal-header {
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem;
+}
+
+#notesModal .modal-body {
+    padding: 1.5rem;
+}
+
+#notesModal .modal-footer {
+    border-top: 1px solid #dee2e6;
+    padding: 1rem;
+}
+
+#driverNotes {
+    resize: none;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    padding: 0.75rem;
+}
+
+#driverNotes:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+} 

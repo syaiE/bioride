@@ -1,0 +1,709 @@
+/* Custom styles to complement Bootstrap */
+:root {
+    --primary-blue: #007bff !important;
+    --primary-blue-dark: #0056b3 !important;
+    --primary-blue-light: #e6f0ff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    height: 100vh; 
+    overflow: hidden;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.create_acc_container {
+    display: flex;
+    width: 100%;
+}
+
+.create_acc_left {
+    position: relative;
+    width: 50%;
+    /* background: url('pic/login pic.png pic.jpg') no-repeat center center; */
+    /* background-size: cover; */
+}
+
+.create_acc_left_details {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.create_acc_left_details img {
+    filter: brightness(100%);
+}
+
+.create_acc_left_details h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.create_acc_left_details p {
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.create_acc_right_details {
+    margin-left: 20%;
+}
+
+.create_acc_right {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.create_acc_right h2 {
+    margin: 0 0 10px 0;
+}
+
+.create_acc_right p {
+    margin: 5px 0 20px 0;
+    color: gray;
+}
+
+.create_acc_right input {
+    width: 76%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.create_acc_right input:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+}
+
+.create_acc_right_name_input {
+    display: flex;
+    width: 80%;
+}
+
+#first_name {
+    margin-right: 10px;
+}
+
+.create_acc_gender {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #333;
+    display: flex;
+    align-items: center;
+    width: 80%;
+
+    input[type="radio"] {
+        margin-left: 10px;
+        margin-right: 5px;
+    }
+}
+
+.create_acc_right button {
+    width: 80%;
+    padding: 10px;
+    margin: 6px 0;
+    margin-top: 20px;
+    background-color: var(--primary-blue);
+    color: white;
+    font-style: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#login_page_btn {
+    width: 80%;
+    padding: 5px;
+    margin: 6px 0;
+    background-color: transparent;
+    font-style: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+#login_page_btn a {
+    font-size: 12px;
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+.create_acc_right button:hover {
+    background-color: var(--primary-blue-dark);
+}
+
+.create_acc_right a {
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+.create_acc_right a:hover {
+    color: var(--primary-blue-dark);
+}
+
+.agree_w_tnc_container {
+    display: flex;
+}
+
+input.agree_w_tnc {
+    width: auto;
+}
+
+.agree_w_tnc {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #9f9f9f;
+}
+
+.agree_w_tnc_container p {
+    margin-top: 20px;
+    margin-left: 15px;
+    font-size: 14px;
+    width: 80%;
+}
+
+.bioridelogo-image {
+    width: 200px;
+    margin-left: 20px;
+    margin-bottom: 5px;
+}
+
+/* NOT SURE IF I NEED THIS */
+.create_acc_descriptions {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #9f9f9f;
+}
+
+/* NOT SURE IF I NEED THIS */
+.create_acc_image {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    margin: 0 0 20px 0;
+}
+
+.login-car-image {
+    width: 100%;
+    object-fit: cover;
+    margin: 0 0 20px 0;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 5px;
+    text-align: center;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-button {
+    background-color: var(--primary-blue);
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.modal-button:hover {
+    background-color: var(--primary-blue-dark);
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup.hidden {
+    display: none;
+}
+
+.popup-content {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.popup-content h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.popup-content p {
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.popup-content .subtext {
+    font-size: 0.9em;
+    color: #999;
+}
+
+p.subtext {
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.popup-button {
+    padding: 12px 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.popup-button.primary {
+    background-color: var(--primary-blue);
+    color: white;
+}
+
+.popup-button.primary:hover {
+    background-color: var(--primary-blue-dark);
+}
+
+.popup-button.secondary {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.popup-button.secondary:hover {
+    background-color: #e0e0e0;
+}
+
+@media screen and (max-width: 768px) {
+    .create_acc_right_name_input {
+        display: block;
+        width: 100%;
+    }
+
+    .create_acc_gender {
+        font-size: 12px;
+        width: 20%;
+    }
+
+    .agree_w_tnc_container p {
+        font-size: 12px;
+    }
+
+    #createAccountForm {
+        margin-left: -30px;
+    }
+}
+
+@media screen and (max-width: 679px) {
+    .create_acc_left {
+        display: none;
+    }
+
+    .create_acc_right {
+        width: 100%;
+    }
+}
+
+/* Role Selection Styles */
+.role-selection {
+    margin: 20px 0;
+    width: 80%;
+}
+
+.role-selection label {
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: bold;
+}
+
+.role-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.role-option {
+    flex: 1;
+    text-align: center;
+}
+
+.role-option input[type="radio"] {
+    display: none;
+}
+
+.role-option label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 2px solid var(--primary-blue);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--primary-blue);
+}
+
+.role-option label i {
+    font-size: 1.25rem;
+    color: var(--primary-blue);
+}
+
+.role-option input[type="radio"]:checked + label {
+    background-color: var(--primary-blue) !important;
+    color: white;
+}
+
+.role-option input[type="radio"]:checked + label i {
+    color: white;
+}
+
+/* Driver Fields Styles */
+#driver-fields {
+    width: 80%;
+    margin: 15px 0;
+}
+
+#driver-fields input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#driver-fields input:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+}
+
+/* Password Requirements Styling */
+.password-requirements {
+    background-color: var(--primary-blue-light);
+    padding: 0.75rem;
+    border-radius: 0.375rem;
+    margin: 0.5rem 0;
+    font-size: 0.875rem;
+}
+
+.password-requirements small {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+}
+
+.password-requirements ul {
+    margin: 0;
+    padding-left: 0.5rem;
+}
+
+.password-requirements li {
+    margin: 0.25rem 0;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.password-requirements li i {
+    font-size: 0.75rem;
+}
+
+.text-success {
+    color: #198754 !important;
+}
+
+.text-danger {
+    color: #dc3545 !important;
+}
+
+#password-match-message {
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+/* Form validation styling */
+.form-control.is-invalid {
+    border-color: #dc3545;
+    padding-right: calc(1.5em + 0.75rem);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.form-control.is-valid {
+    border-color: #198754;
+    padding-right: calc(1.5em + 0.75rem);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+/* Form container */
+.form-control-sm {
+    font-size: 0.875rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Add padding to the bottom of the form to account for fixed buttons and ensure scrolling */
+#createAccountForm {
+    padding-bottom: 220px; /* Increased padding further for more clearance */
+    position: relative;
+    /* Define a max-height to enable scrolling, allowing space for elements outside the form */
+    max-height: calc(100vh - 80px); /* Example: Leave 80px space for header/footer/margins */
+    overflow-y: auto; /* Enable vertical scrolling */
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary-blue) #f8f9fa;
+    box-sizing: border-box; /* Include padding in the element's total width and height */
+}
+
+/* Customize scrollbar for webkit browsers */
+#createAccountForm::-webkit-scrollbar {
+    width: 6px;
+}
+
+#createAccountForm::-webkit-scrollbar-track {
+    background: #f8f9fa;
+}
+
+#createAccountForm::-webkit-scrollbar-thumb {
+    background-color: var(--primary-blue);
+    border-radius: 4px;
+}
+
+#createAccountForm > .position-sticky {
+    position: sticky;
+    bottom: 0;
+    background: white;
+    padding: 0.75rem 1rem;
+    border-top: 1px solid #dee2e6;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    margin-top: 2rem; 
+}
+
+
+
+.col-lg-7.d-flex.align-items-center.justify-content-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Allow this flex container to take up available height and manage overflow if needed */
+    min-height: 100vh;
+    overflow: hidden; 
+}
+
+.col-lg-7.d-flex.align-items-center.justify-content-center > div {
+    width: 100%;
+    max-width: 700px;
+    /* Removed flex-direction and overflow to let the child form manage scrolling */
+    /* Explicitly setting height or max-height on this div might also help */
+    /* max-height: 100vh; */ /* Consider setting if needed */
+    padding: 1.5rem; /* Explicit padding to match p-3, will be adjusted by p-lg-4 */
+}
+
+/* Reduce spacing between elements */
+.mb-2 {
+    margin-bottom: 0.5rem !important;
+}
+
+.mb-3 {
+    margin-bottom: 0.75rem !important;
+}
+
+
+.form-control-sm {
+    height: calc(1.5em + 0.5rem + 2px);
+}
+
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.role-options .btn-outline-primary {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.password-requirements-modal {
+    background-color: var(--primary-blue-light);
+    padding: 0.75rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+}
+
+.password-requirements-modal small {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+}
+
+.password-requirements-modal ul {
+    margin: 0;
+    padding-left: 0.5rem;
+}
+
+.password-requirements-modal li {
+    margin: 0.25rem 0;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.password-requirements-modal li i {
+    font-size: 0.75rem;
+}
+
+.text-success {
+    color: #198754 !important;
+}
+
+.text-danger {
+    color: #dc3545 !important;
+}
+
+#password-match-message {
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+/* Form validation styling */
+.form-control.is-invalid {
+    border-color: #dc3545;
+    padding-right: calc(1.5em + 0.75rem);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.form-control.is-valid {
+    border-color: #198754;
+    padding-right: calc(1.5em + 0.75rem);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+/* Verification section styling */
+#verificationCodeSection {
+    margin-bottom: 0.5rem;
+}
+
+#verificationCodeSection small {
+    font-size: 0.75rem;
+}
+
+/* Terms and conditions styling */
+.form-check-label.small {
+    font-size: 0.75rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #createAccountForm {
+        padding-bottom: 180px; /* Adjusted padding for smaller screens */
+        max-height: calc(100vh - 60px); /* Adjusted max-height for smaller screens */
+    }
+    
+    #createAccountForm > .position-sticky {
+         padding: 0.75rem 1rem; /* Adjusted padding for smaller screens */
+         max-width: 100%; /* Allow full width on smaller screens */
+         left: 0;
+         right: 0;
+         margin-left: 0; /* Remove auto margins on smaller screens */
+         margin-right: 0;
+    }
+    
+    .btn-sm {
+        padding: 0.2rem 0.4rem;
+        font-size: 0.8rem;
+    }
+    
+    /* Adjust max-width for smaller screens if necessary */
+    .col-lg-7.d-flex.align-items-center.justify-content-center > div {
+         max-width: 95%; /* Example: Adjust max-width on smaller screens */
+         padding: 1rem; /* Adjusted padding for smaller screens */
+    }
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-blue-dark) !important;
+    border-color: var(--primary-blue-dark) !important;
+    color: white !important;
+}
+
+.role-options .btn-outline-primary:hover {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    color: white !important;
+}

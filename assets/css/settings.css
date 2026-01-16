@@ -1,0 +1,71 @@
+/* --- Settings Page Layout & Scrolling (Bulletproof Version) --- */
+
+/* Force the body and html to be full height */
+html, body {
+    height: 100%;
+    overflow: hidden; /* Prevent the main body from scrolling */
+}
+
+/* Ensure the navbar height is accounted for.
+   Adjust 60px if your navbar is taller or shorter. */
+:root {
+    --navbar-height: 60px; 
+}
+
+/* We target the direct child of the body to apply the layout */
+.container-fluid.p-0 {
+    height: calc(100vh - var(--navbar-height));
+}
+
+/* Main container for the settings layout */
+.settings-container {
+    display: flex !important; /* Use !important to override Bootstrap's .row */
+    height: 100%; /* Take up the full height of its parent (.container-fluid) */
+}
+
+/* Left Column: Settings Navigation */
+.settings-container .col-lg-3 {
+    flex-shrink: 0;
+}
+
+/* Right Column: Settings Content */
+.settings-container .col-lg-9 {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+    min-width: 0;
+}
+
+/* Make the tab content area scrollable */
+.settings-container .tab-content {
+    overflow-y: auto !important; /* THIS IS THE MAGIC! Force scrolling */
+    flex-grow: 1;
+    padding: 1.5rem; /* Add a bit more padding for comfort */
+}
+
+/* --- Optional: Improved Scrollbar --- */
+.settings-container .tab-content::-webkit-scrollbar {
+    width: 8px;
+}
+.settings-container .tab-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.settings-container .tab-content::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+.settings-container .tab-content::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* --- General Styling --- */
+.delete-section {
+    border: 1px solid var(--bs-danger-border-subtle);
+    background-color: var(--bs-danger-bg-subtle);
+}
+.profile-pic-circle.large {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}

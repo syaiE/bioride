@@ -1,0 +1,64 @@
+/* --- RIDE HISTORY PAGE STYLES --- */
+
+.activity-menu .active-menu a {
+    background-color: #e7f1ff;
+    color: #0d6efd;
+    font-weight: bold;
+    border-radius: 0.5rem;
+}
+
+.card-header-tabs {
+    margin-bottom: -1px;
+}
+
+.nav-tabs .nav-link {
+    color: #495057;
+    font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+    color: #0d6efd;
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+
+.history-item {
+    padding: 1.25rem 1rem;
+    border-bottom: 1px solid #f0f0f0 !important;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.history-item:last-child {
+    border-bottom: none !important;
+}
+
+.history-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* --- START: SCROLL AND FILTER FIX --- */
+
+/* This is the parent card body that contains the filter and the list */
+.card-body {
+    display: flex;
+    flex-direction: column; /* Arrange children (filter and list) vertically */
+    /* Set a fixed height or a height relative to the viewport */
+    /* Let's use a calculation to fill the remaining space */
+    height: calc(100vh - 250px); /* Adjust 250px based on your header/footer/title height */
+}
+
+/* This container will hold the list of rides */
+.history-scroll-container {
+    flex-grow: 1; /* Allows this container to expand and fill available space */
+    overflow-y: auto; /* This will now work correctly */
+    padding-right: 10px; /* Space for the scrollbar */
+}
+
+/* Style for the date filter input */
+#dateFilter {
+    max-width: 250px;
+}
+
+/* --- END: SCROLL AND FILTER FIX --- */
+.d-none {
+    display: none !important;
+}
